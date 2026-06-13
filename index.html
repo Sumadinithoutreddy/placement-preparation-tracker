@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Preparation Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📚 Placement Preparation Tracker</h1>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>DSA Progress</h3>
+            <progress id="dsaProgress" value="0" max="100"></progress>
+            <p id="dsaPercent">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Java Progress</h3>
+            <progress id="javaProgress" value="0" max="100"></progress>
+            <p id="javaPercent">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>SQL Progress</h3>
+            <progress id="sqlProgress" value="0" max="100"></progress>
+            <p id="sqlPercent">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development Progress</h3>
+            <progress id="webProgress" value="0" max="100"></progress>
+            <p id="webPercent">0%</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <!-- DSA ROADMAP -->
+        <div class="card roadmap-card">
+
+            <h2>📘 DSA Roadmap</h2>
+
+            <h4>Level 1 - Basics</h4>
+
+<label>
+    <input type="checkbox" class="dsa-topic">
+    Arrays
+
+    <a href="https://www.geeksforgeeks.org/array-data-structure-guide/" target="_blank" class="learn-btn">
+        Learn
+    </a>
+
+    <a href="https://leetcode.com/tag/array/" target="_blank" class="practice-btn">
+        Solve
+    </a>
+</label>
+            <label><input type="checkbox" class="dsa-topic"> Strings</label>
+            <label><input type="checkbox" class="dsa-topic"> Sorting</label>
+            <label><input type="checkbox" class="dsa-topic"> Searching</label>
+
+            <h4>Level 2 - Intermediate</h4>
+
+            <label><input type="checkbox" class="dsa-topic"> Linked List</label>
+            <label><input type="checkbox" class="dsa-topic"> Stack</label>
+            <label><input type="checkbox" class="dsa-topic"> Queue</label>
+            <label><input type="checkbox" class="dsa-topic"> Recursion</label>
+
+            <h4>Level 3 - Advanced</h4>
+
+            <label><input type="checkbox" class="dsa-topic"> Trees</label>
+            <label><input type="checkbox" class="dsa-topic"> BST</label>
+            <label><input type="checkbox" class="dsa-topic"> Heap</label>
+            <label><input type="checkbox" class="dsa-topic"> Hashing</label>
+
+            <h4>Level 4 - Placement Level</h4>
+
+            <label><input type="checkbox" class="dsa-topic"> Graphs</label>
+            <label><input type="checkbox" class="dsa-topic"> Dynamic Programming</label>
+            <label><input type="checkbox" class="dsa-topic"> Greedy</label>
+            <label><input type="checkbox" class="dsa-topic"> Tries</label>
+
+        </div>
+
+        <!-- JAVA ROADMAP -->
+        <div class="card roadmap-card">
+
+            <h2>☕ Java Roadmap</h2>
+
+            <h4>Core Java</h4>
+
+            <label><input type="checkbox" class="java-topic"> Variables</label>
+            <label><input type="checkbox" class="java-topic"> Data Types</label>
+            <label><input type="checkbox" class="java-topic"> Operators</label>
+            <label><input type="checkbox" class="java-topic"> Loops</label>
+
+            <h4>OOP Concepts</h4>
+
+            <label><input type="checkbox" class="java-topic"> Classes & Objects</label>
+            <label><input type="checkbox" class="java-topic"> Inheritance</label>
+            <label><input type="checkbox" class="java-topic"> Polymorphism</label>
+            <label><input type="checkbox" class="java-topic"> Abstraction</label>
+
+            <h4>Advanced Java</h4>
+
+            <label><input type="checkbox" class="java-topic"> Exception Handling</label>
+            <label><input type="checkbox" class="java-topic"> Collections</label>
+            <label><input type="checkbox" class="java-topic"> Generics</label>
+            <label><input type="checkbox" class="java-topic"> File Handling</label>
+
+            <h4>Backend</h4>
+
+            <label><input type="checkbox" class="java-topic"> JDBC</label>
+            <label><input type="checkbox" class="java-topic"> Servlets</label>
+            <label><input type="checkbox" class="java-topic"> JSP</label>
+            <label><input type="checkbox" class="java-topic"> Multithreading</label>
+
+        </div>
+
+        <!-- SQL ROADMAP -->
+        <div class="card roadmap-card">
+
+            <h2>🗄 SQL Roadmap</h2>
+
+            <h4>Basics</h4>
+
+            <label><input type="checkbox" class="sql-topic"> SELECT</label>
+            <label><input type="checkbox" class="sql-topic"> WHERE</label>
+            <label><input type="checkbox" class="sql-topic"> ORDER BY</label>
+            <label><input type="checkbox" class="sql-topic"> LIMIT</label>
+
+            <h4>Intermediate</h4>
+
+            <label><input type="checkbox" class="sql-topic"> GROUP BY</label>
+            <label><input type="checkbox" class="sql-topic"> HAVING</label>
+            <label><input type="checkbox" class="sql-topic"> Aggregate Functions</label>
+            <label><input type="checkbox" class="sql-topic"> CASE Statements</label>
+
+            <h4>Joins</h4>
+
+            <label><input type="checkbox" class="sql-topic"> INNER JOIN</label>
+            <label><input type="checkbox" class="sql-topic"> LEFT JOIN</label>
+            <label><input type="checkbox" class="sql-topic"> RIGHT JOIN</label>
+            <label><input type="checkbox" class="sql-topic"> SELF JOIN</label>
+
+            <h4>Advanced</h4>
+
+            <label><input type="checkbox" class="sql-topic"> Subqueries</label>
+            <label><input type="checkbox" class="sql-topic"> Views</label>
+            <label><input type="checkbox" class="sql-topic"> Indexes</label>
+            <label><input type="checkbox" class="sql-topic"> Normalization</label>
+
+        </div>
+
+        <!-- WEB DEVELOPMENT ROADMAP -->
+        <div class="card roadmap-card">
+
+            <h2>🌐 Web Development Roadmap</h2>
+
+            <h4>HTML</h4>
+
+            <label><input type="checkbox" class="web-topic"> HTML Basics</label>
+            <label><input type="checkbox" class="web-topic"> Forms</label>
+            <label><input type="checkbox" class="web-topic"> Tables</label>
+            <label><input type="checkbox" class="web-topic"> Semantic Tags</label>
+
+            <h4>CSS</h4>
+
+            <label><input type="checkbox" class="web-topic"> Selectors</label>
+            <label><input type="checkbox" class="web-topic"> Flexbox</label>
+            <label><input type="checkbox" class="web-topic"> Grid</label>
+            <label><input type="checkbox" class="web-topic"> Animations</label>
+
+            <h4>JavaScript</h4>
+
+            <label><input type="checkbox" class="web-topic"> Variables</label>
+            <label><input type="checkbox" class="web-topic"> Functions</label>
+            <label><input type="checkbox" class="web-topic"> DOM Manipulation</label>
+            <label><input type="checkbox" class="web-topic"> Events</label>
+
+            <h4>Frontend Development</h4>
+
+            <label><input type="checkbox" class="web-topic"> Responsive Design</label>
+            <label><input type="checkbox" class="web-topic"> Local Storage</label>
+            <label><input type="checkbox" class="web-topic"> APIs</label>
+            <label><input type="checkbox" class="web-topic"> Git & GitHub</label>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
